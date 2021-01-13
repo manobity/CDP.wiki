@@ -22,4 +22,6 @@ CDP será um sistema de controle de projetos baseado nas informações obtidas p
  * Cadastro de Componentes (Sistemas)
 
 # Versão 3
-
+ * Relatório de Pagamentos
+ * Relatório Analítico
+ * Relatório de Pendencias
