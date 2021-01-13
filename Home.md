@@ -1,7 +1,10 @@
-# <Descrição>
+# Controle de Projetos
 
+CDP será um sistema de controle de projetos baseado nas informações obtidas pelo Jira, com ele será possível rastrear as informações do projeto como estimativa, épicos, histórias, tarefas e fábrica e atividades de apoio.
 
-# Versão 1
+## Etapas
+
+# Versão 1 (MVP)
  * Documentação de banco de dados (MER)
  * Configuração do ambiente de desenvolvimento e produção
  * Definição do banco de dados e Stack de desenvolvimento
