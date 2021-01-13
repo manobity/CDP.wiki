@@ -6,8 +6,8 @@ CDP será um sistema de controle de projetos baseado nas informações obtidas p
 
 # Versão 1 (MVP)
  * Documentação de banco de dados (MER)
- * Configuração do ambiente de desenvolvimento e produção
  * Definição do banco de dados e Stack de desenvolvimento
+ * Configuração do ambiente de desenvolvimento
  * Criação das migrations e seeds
  * Criar um deamon para extração de informações do JIRA
  * Criar sistema de cadastro de usuários com autenticação básica
